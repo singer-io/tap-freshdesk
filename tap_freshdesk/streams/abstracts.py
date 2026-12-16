@@ -489,7 +489,7 @@ class ParentBaseStream(IncrementalStream):
             {
                 "order_by": self.replication_keys[0],
                 "order_type": "asc",
-                "include": "requester,company,stats",
+                "include": "requester,company,stats,description",
             }
         )
 
